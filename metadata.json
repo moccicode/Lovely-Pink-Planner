@@ -1,0 +1,5 @@
+{
+  "name": "Lovely Pink Planner",
+  "description": "A charming and aesthetic todo manager with a lovely pastel theme, integrated with Supabase for real-time task management and Gemini for daily motivational quotes.",
+  "requestFramePermissions": []
+}
